@@ -31,3 +31,5 @@ files:
         org.gnome.World.PikaBackup \
         org.nickvision.tubeconverter \
         org.signal.Signal
+
+      flatpak install --user https://lightmime.pataar.nl/flatpak/lightmime.flatpakref

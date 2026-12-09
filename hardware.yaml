@@ -37,6 +37,7 @@ packages:
   - gst-plugins-good
   - gst-plugins-bad
   - gst-plugins-ugly
+  - gst-plugin-pipewire
   - gst-libav
 
   # Audio

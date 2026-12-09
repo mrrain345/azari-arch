@@ -1,6 +1,9 @@
 packages:
   - openssh
   - flatpak
+  - proton-vpn-gtk-app
+  - yt-dlp
+  - fuse2
 
   - man-db
   - man-pages
