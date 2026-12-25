@@ -69,3 +69,16 @@ hl.window_rule({
   float = true,
   persistent_size = true,
 })
+
+-- Picture in picture
+hl.window_rule({
+  name = "picture-in-picture",
+  match = { initial_title = "Picture in picture" },
+  float = true,
+  pin = true,
+  size = { 400, 400 * 9/16 },
+  move = { "monitor_w - window_w - 10", "monitor_h - window_h - 10" },
+  keep_aspect_ratio = true,
+  decorate = false,
+  no_dim = true,
+})
