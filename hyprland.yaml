@@ -42,5 +42,12 @@ systemd:
     service:
       enabled: true
 
+files:
+  "/etc/xdg/xdg-desktop-portal/hyprland-portals.conf":
+    content: |
+      [preferred]
+      default=hyprland;gtk
+      org.freedesktop.impl.portal.Secret=gnome-keyring
+
 postinstall:
   - su mrrain -c "paru -S --noconfirm ffmpeg-audio-thumbnailer code-marketplace"
