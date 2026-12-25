@@ -1,0 +1,3 @@
+[wfd]
+wfd-aosp-pmt-pid = true
+wfd-no-audio = true

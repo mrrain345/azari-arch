@@ -16,6 +16,7 @@ import:
   - fonts.yaml
   - development.yaml
   - hyprland.yaml
+  - fluxcast.yaml
 
 postinstall:
   - env KERNEL_VERSION=$(pacman -Q linux | cut -d ' ' -f 2 | sed 's/\.arch/-arch/')
