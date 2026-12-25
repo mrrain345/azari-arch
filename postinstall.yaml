@@ -14,13 +14,17 @@ files:
 
       curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
 
-      flatpak install app.drey.EarTag \
+      flatpak install \
+        app.drey.EarTag \
         com.belmoussaoui.Authenticator \
         com.github.tchx84.Flatseal \
         com.google.Chrome \
+        com.valvesoftware.Steam \
         io.bassi.Amberol \
-        io.github.celluloid_player.Celluloid \
+        io.exodus.Exodus \
+        io.github.diegopvlk.Cine \
         io.github.kolunmi.Bazaar \
+        io.github.wartybix.Constrict \
         io.missioncenter.MissionCenter \
         org.gimp.GIMP \
         org.gnome.Calculator \
@@ -29,6 +33,7 @@ files:
         org.gnome.SimpleScan \
         org.gnome.TextEditor \
         org.gnome.World.PikaBackup \
+        org.gnome.seahorse.Application \
         org.nickvision.tubeconverter \
         org.signal.Signal
 
